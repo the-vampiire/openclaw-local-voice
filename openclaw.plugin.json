@@ -1,0 +1,66 @@
+{
+  "id": "local-voice",
+  "uiHints": {
+    "port": {
+      "label": "Server Port",
+      "placeholder": "8880"
+    },
+    "ttsModel": {
+      "label": "TTS Model",
+      "help": "HuggingFace model ID for Kokoro TTS"
+    },
+    "ttsVoice": {
+      "label": "TTS Voice",
+      "help": "Kokoro voice preset (e.g. af_heart, af_bella)"
+    },
+    "sttModel": {
+      "label": "STT Model",
+      "help": "HuggingFace model ID for Whisper STT"
+    },
+    "autoStart": {
+      "label": "Auto-Start Server",
+      "help": "Start mlx-audio server automatically with gateway"
+    },
+    "pythonPath": {
+      "label": "Python Path",
+      "help": "Path to Python 3.13 binary (or venv python)",
+      "advanced": true
+    }
+  },
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": true
+      },
+      "port": {
+        "type": "number",
+        "default": 8880
+      },
+      "host": {
+        "type": "string",
+        "default": "127.0.0.1"
+      },
+      "ttsModel": {
+        "type": "string",
+        "default": "mlx-community/Kokoro-82M-bf16"
+      },
+      "ttsVoice": {
+        "type": "string",
+        "default": "af_heart"
+      },
+      "sttModel": {
+        "type": "string",
+        "default": "mlx-community/whisper-large-v3-turbo-asr-fp16"
+      },
+      "autoStart": {
+        "type": "boolean",
+        "default": true
+      },
+      "pythonPath": {
+        "type": "string"
+      }
+    }
+  }
+}
